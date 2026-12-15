@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T20:00:40.492Z",
+  "generatedAt": "2026-12-15T02:24:11.471Z",
   "status": "ok",
   "windowStart": "2026-04-27T09:03:48.976Z",
-  "windowEnd": "2026-12-07T20:00:39.792Z",
-  "totalRuns": 33,
+  "windowEnd": "2026-12-15T02:24:10.970Z",
+  "totalRuns": 34,
   "totalIncidents": 0,
   "runsWithIncidents": 0,
   "regressionShare": 0,
